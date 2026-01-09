@@ -1,0 +1,16 @@
+body{
+    background-color: #fca1ee;
+    font-family: sans-serif;
+    text-align: center;
+}
+h1{
+    color: aquamarine;
+}
+.box{
+    background-color: #fff;
+    margin: 10px auto;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    font-size: 20px;
+}
